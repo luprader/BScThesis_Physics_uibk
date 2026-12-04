@@ -1,4 +1,4 @@
-# BscThesis_Physics_uibk
+# BScThesis_Physics_uibk
 ### Author: Lukas Prader
 
 ## Overview: 
