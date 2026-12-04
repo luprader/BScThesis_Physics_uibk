@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the thesis below."
+title: "BScThesis_Physics_uibk"
+authors:
+  - family-names: Prader
+    given-names: Lukas
+license: MIT
+repository-code: "https://github.com/luprader/BScThesis_Physics_uibk"
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: Prader
+      given-names: Lukas
+  title: "An information-theoretical approach to internal models in a Partially Observable Markov Decision Process"
+  institution: "University of Innsbruck, Faculty of Mathematics, Computer Science and Physics, Institute for Theoretical Physics"
+  date-published: 2024-07-24
